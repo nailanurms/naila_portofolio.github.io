@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hobi — Portfolio Saya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGASI -->
+  <nav>
+    <a href="index.html" class="nav-logo">✦ Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="hobi.html" class="active">Hobi</a></li>
+    </ul>
+  </nav>
+
+  <!-- ANIMASI WARNA BERGERAK -->
+  <div class="color-bar"></div>
+
+  <main>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="index.html">Beranda</a> / Hobi
+      </div>
+      <h1 class="section-title" style="font-size:2.5rem;">Hobi & Minat</h1>
+      <p style="color:var(--muted); font-size:0.95rem;">
+        Hal-hal yang saya nikmati di luar bangku kuliah.
+      </p>
+    </div>
+
+    <!-- GAMBAR PROFIL MINI -->
+    <div style="display:flex; align-items:center; gap:1.5rem; margin-bottom:3rem; animation: fadeUp 0.7s ease both 0.1s;">
+      <img src="foto.jpg" alt="Foto" style="width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid var(--border);">
+      <div>
+        <div style="font-family:var(--font-display);font-size:1rem;font-weight:700;">Naila Nur Mahdasysyifa</div>
+        <div style="font-size:0.8rem;color:var(--accent);">Mahasiswa Manajemen Informasi dan Komunikasi</div>
+      </div>
+    </div>
+
+    <!-- INTRO -->
+    <div class="card" style="animation: fadeUp 0.7s ease both 0.2s;">
+      <h2 class="section-title">Tentang Hobi Saya</h2>
+      <div class="section-line"></div>
+      <p style="color:var(--muted);">
+        Hobi bagi saya bukan sekadar pengisi waktu luang — melainkan cara saya 
+        tumbuh, berekspresi, dan menemukan inspirasi baru. Berikut adalah beberapa 
+        aktivitas yang paling saya nikmati:
+      </p>
+    </div>
+
+    <!-- GRID KARTU HOBI (dengan animasi hover & float) -->
+    <div class="hobby-grid">
+
+      <div class="hobby-card">
+        <span class="hobby-icon">📚</span>
+        <div class="hobby-name">Membaca Buku</div>
+        <p class="hobby-desc">
+          Saya gemar membaca buku teknologi, sains populer, dan sesekali fiksi ilmiah. 
+          Membaca memperluas wawasan dan memicu ide-ide baru.
+        </p>
+      </div>
+
+      <div class="hobby-card">
+        <span class="hobby-icon">🎸</span>
+        <div class="hobby-name">Mendengarkan Musik</div>
+        <p class="hobby-desc">
+          Musik adalah teman saat saya butuh relaksasi. Saya menikmati RnB dan Rock
+          untuk mendapat ketenangan.
+        </p>
+      </div>
+
+      <div class="hobby-card">
+        <span class="hobby-icon">📷</span>
+        <div class="hobby-name">Fotografi</div>
+        <p class="hobby-desc">
+          Mendokumentasikan momen sehari-hari melalui lensa kamera. Saya tertarik 
+          pada hal-hal yang memancarkan estetika.
+        </p>
+      </div>
+
+      <div class="hobby-card">
+        <span class="hobby-icon">💻</span>
+        <div class="hobby-name">Belajar</div>
+        <p class="hobby-desc">
+          Belajar dan Bereksperimen dengan hal-hal yang baru
+          adalah cara saya belajar di luar perkuliahan.
+        </p>
+      </div>
+
+      <div class="hobby-card">
+        <span class="hobby-icon">🎬</span>
+        <div class="hobby-name">Menonton Film</div>
+        <p class="hobby-desc">
+          Film thriller, serta film fiksi ilmiah 
+          menjadi pilihan utama saya di waktu senggang.
+        </p>
+      </div>
+
+      <div class="hobby-card">
+        <span class="hobby-icon">🚶</span>
+        <div class="hobby-name">Jalan Santai</div>
+        <p class="hobby-desc">
+          Berjalan kaki di taman atau sekitar kota sambil mendengarkan podcast 
+          teknologi membantu saya tetap segar dan terinspirasi.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- DAFTAR LENGKAP (ul wajib) -->
+    <div class="card" style="animation: fadeUp 0.7s ease both 0.7s;">
+      <h2 class="section-title">Daftar Semua Hobi</h2>
+      <div class="section-line"></div>
+      <ul class="styled-list">
+        <li>Membaca buku teknologi, sains populer, dan fiksi ilmiah</li>
+        <li>Mendengarkan Musik — RnB dan Rock</li>
+        <li>Mendokumentasikan hal-hal terkait memoris dan estetika</li>
+        <li>Belajar — Mencari Hal baru</li>
+        <li>Menonton film thriller dan fiksi ilmiah</li>
+        <li>Jalan santai sambil mendengarkan musik </li>
+      </ul>
+    </div>
+
+    <!-- LINK FAVORIT TERKAIT HOBI -->
+    <div style="margin-top:3rem; animation: fadeUp 0.7s ease both 0.9s;">
+      <h2 class="section-title">Link Favorit Terkait Hobi</h2>
+      <div class="section-line"></div>
+      <div class="link-grid">
+        <a href="https://www.goodreads.com" target="_blank" class="link-card">
+          <span class="link-icon">📖</span> Goodreads
+        </a>
+        <a href="https://youtube.com/@naiiiilanms?si=9yxhhuvh39ou0GXT" target="_blank" class="link-card">
+          <span class="link-icon">📸</span> Unsplash
+        </a>
+        <a href="https://open.spotify.com/user/hpmvazzrhrwjoeq7g2mgxxs8k?si=8323999e2ab049d9" target="_blank" class="link-card">
+          <span class="link-icon">🎵</span> Spotify
+        </a>
+      </div>
+    </div>
+
+    <!-- TOMBOL NAVIGASI -->
+    <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:3rem;">
+      <a href="index.html" class="btn">← Beranda</a>
+      <a href="profil.html" class="btn">Lihat Profil</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Naila Nur Mahdasysyifa</span> — About Me</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda — Portfolio Saya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGASI -->
+  <nav>
+    <a href="index.html" class="nav-logo">✦ Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="hobi.html">Hobi</a></li>
+    </ul>
+  </nav>
+
+  <!-- ANIMASI WARNA BERGERAK -->
+  <div class="color-bar"></div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="hero-tag"><span class="dot"></span> Mahasiswa Aktif</span>
+        <h1 class="hero-title">
+          Halo, Saya
+          <span>Naila Nur Mahdasysyifa</span>
+        </h1>
+        <p class="hero-desc">
+          Mahasiswa Program Studi Manajemen Informassi dan Komunikasi.
+        </p>
+        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="profil.html" class="btn">Lihat Profil →</a>
+          <a href="hobi.html" class="btn">Lihat Hobi</a>
+        </div>
+      </div>
+
+      <!-- GAMBAR PROFIL -->
+      <div class="profile-img-wrap">
+        <img src="foto.jpg" alt="Foto Profil" class="profile-img">
+      </div>
+    </section>
+
+    <!-- TICKER ANIMASI BERGERAK (translateX) -->
+    <div class="ticker-wrap">
+      <div class="ticker">
+        <span class="ticker-item"><span>✦</span> Naila </span>
+        <span class="ticker-item"><span>✦</span> Mahasiswa</span>
+        <span class="ticker-item"><span>✦</span> MMTC</span>
+        <span class="ticker-item"><span>✦</span> Manajemen Informasi dan Komunikasi</span>
+        <!-- Duplikat untuk loop mulus -->
+        <span class="ticker-item"><span>✦</span> Naila</span>
+        <span class="ticker-item"><span>✦</span> Mahasiswa</span>
+        <span class="ticker-item"><span>✦</span> MMTC</span>
+        <span class="ticker-item"><span>✦</span> Manajemen Informasi dan Komunikasi</span>
+      </div>
+    </div>
+
+    <!-- STATISTIK -->
+    <div class="stats-row">
+      <div class="stat">
+        <span class="stat-num">3+</span>
+        <span class="stat-label">Halaman Web</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">Hobi & Minat</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">CSS</span>
+        <span class="stat-label">Animasi Aktif</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">2024</span>
+        <span class="stat-label">Tahun Belajar</span>
+      </div>
+    </div>
+
+    <!-- PERKENALAN -->
+    <div class="card" style="animation: fadeUp 0.7s ease both 0.4s;">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="section-line"></div>
+      <p style="color: var(--muted); margin-bottom: 1.5rem;">
+        Perkenalkan, nama saya <strong style="color:var(--text)">Naila Nur Mahdasysyifa</strong>, mahasiswa semester
+        aktif di Program Studi Manajemen Informasi dan Komunikasi. 
+      </p>
+      <p style="color: var(--muted); margin-bottom: 1.5rem;">
+        Saya percaya bahwa web bukan sekadar kumpulan kode, melainkan sebuah medium
+        ekspresi. Setiap halaman yang dibuat adalah kesempatan untuk menyampaikan
+        sesuatu dengan cara yang indah dan fungsional.
+      </p>
+
+      <!-- DAFTAR HOBI (ul) -->
+      <h3 style="font-family: var(--font-display); font-size:1rem; color:var(--accent); margin-bottom:1rem;">
+        Beberapa hobi saya:
+      </h3>
+      <ul class="styled-list">
+        <li>Membaca buku fiksi maupun non fiksi</li>
+        <li>Mendengarkan  musik (RnB an Rock)</li>
+        <li>Fotografi</li>
+        <li>Belajar hal baru</li>
+      </ul>
+    </div>
+
+    <!-- LINK FAVORIT -->
+    <div style="margin-top: 3rem; animation: fadeUp 0.7s ease both 0.6s;">
+      <h2 class="section-title">Link Favorit</h2>
+      <div class="section-line"></div>
+      <div class="link-grid">
+        <a href="https://developer.mozilla.org" target="_blank" class="link-card">
+          <span class="link-icon">🌐</span> MDN Web Docs
+        </a>
+        <a href="https://www.w3schools.com" target="_blank" class="link-card">
+          <span class="link-icon">📚</span> W3Schools
+        </a>
+        <a href="https://css-tricks.com" target="_blank" class="link-card">
+          <span class="link-icon">🎨</span> CSS Tricks
+        </a>
+        <a href="https://codepen.io" target="_blank" class="link-card">
+          <span class="link-icon">✏️</span> CodePen
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Naila Nur Mahdasysyifa</span> — About Me</p>
+  </footer>
+
+</body>
+</html>
